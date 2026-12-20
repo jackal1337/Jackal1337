@@ -1,23 +1,25 @@
-# Jackal
+# Samuel (`@jackal1337`)
 
-I build interactive developer tools with React, TypeScript, CLI and TUI.
+**Software Engineer — Rust, Python & TypeScript** · Czechia (CET) · Open to engineering roles & freelance
 
-## Featured Projects
+I build single-binary Rust CLI and proxy tools, fullstack TypeScript/React web apps, and self-hosted Linux/Docker infrastructure.
 
-- [Discord Bot Manager](https://github.com/Jackal1337/discord-bot-manager) - Web UI + CLI for managing Discord bots with monitoring, logs and PM2 integration.
-- [DFF-Loader](https://github.com/Jackal1337/DFF-Loader) - Three.js loader for RenderWare DFF models and TXD texture dictionaries.
-- [WEDOS CLI](https://github.com/Jackal1337/wedos-cli) - CLI for domain and DNS operations via WEDOS WAPI.
-- [SSL Manager](https://github.com/Jackal1337/ssl-manager) - Web app for SSL certificate and Apache virtual host management.
+## Selected Projects
 
-## Current Focus
+- **[mcpdiet](https://github.com/jackal1337/mcpdiet)** (v0.1.1) — Single-binary Rust drop-in proxy for stdio MCP servers with token & `tools/list` schema telemetry, lossless spill-to-disk compaction (up to 98% token reduction), tool firewall & fail-closed secret redaction, embedded live SSE dashboard, and 79 automated tests + CI (`MSRV 1.85+`, `rustsec/audit`).
+- **[ssl-manager](https://github.com/jackal1337/ssl-manager)** — Next.js 15 & TypeScript web app for managing Apache virtual hosts and Let's Encrypt SSL certificates via Certbot, with existing config import and dry-run simulation mode.
+- **[DFF-Loader](https://github.com/jackal1337/DFF-Loader)** — ES Module Three.js loader (`npm i dff-loader`) for RenderWare DFF 3D models and TXD textures with BinMesh PLG materials, skeletal weights, and DXT1/3/5 decompression.
+- **[wedos-cli](https://github.com/jackal1337/wedos-cli)** — Command-line client for managing Wedos DNS records, domain billing, and account credits.
+- **[notjackal.eu](https://notjackal.eu)** — Bilingual (EN/CS) developer portfolio (100/100/100/100 Lighthouse) and interactive web utilities (including the Gray Zone Warfare Vendor REP Calculator).
 
-- Keyboard-first UX
-- TUI applications
-- Practical developer tooling (DX)
-- Open-source contributions in React tooling ecosystems
+## Core Stack
+
+- **Systems & Backend:** Rust (Tokio, Axum), Python, Node.js, PHP, SQLite
+- **Frontend & UI/UX:** TypeScript, React, Next.js, Vite, Three.js
+- **Infra & Quality:** Docker, Compose, Traefik, Linux VPS, GitHub Actions CI
 
 ## Contact
 
-- Website: [notjackal.eu](https://notjackal.eu)
-- LinkedIn: [linkedin.com/in/jackal](https://linkedin.com/in/jackal)
+- Portfolio: [notjackal.eu](https://notjackal.eu)
 - Email: [jackal@notjackal.eu](mailto:jackal@notjackal.eu)
+- Discord: `notjackal.`
